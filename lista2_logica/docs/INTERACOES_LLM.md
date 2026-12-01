@@ -47,14 +47,14 @@ os 3 argumentos saíram válidos. A saída está em `docs/saida_argumentos_do_al
 
 ## Contribuição do aluno
 
-- Pedido feito ao Claude: [Pedi ao claude que verificasse o documento e a permissão de seu uso, e pedi que fizesse 95% do trabalho (código, casos testes, etc) e deixasse as conferências e execuções para mim.]
+- Pedido feito ao Claude: Pedi ao Claude que verificasse o documento e a permissão de seu uso, e pedi que fizesse 95% do trabalho (código, casos testes, etc) e deixasse as conferências e execuções para mim.
 
-- Conferência da tabela de equivalências: [de acordo com o slide da parte 1 do curso, fornecido no classroom da turma, nada mudou e está tudo correto, exceto que no slide fornecido não há a nomeação exata das equivalências, ainda assim, consegui identificar todas.]
+- Conferência da tabela de equivalências: De acordo com o slide da parte 1 do curso, fornecido no classroom da turma, nada mudou e está tudo correto, exceto que no slide fornecido não há a nomeação exata das equivalências, ainda assim, consegui identificar todas.
 
-- Conferência dos 2 teoremas de consequência lógica: [os teoremas estão corretos, entretanto, não lembrava da forma de escrita utilizada e tive de reaprendê-las.]
+- Conferência dos 2 teoremas de consequência lógica: Os teoremas estão corretos, entretanto, não lembrava da forma de escrita utilizada e tive de reaprendê-las.
 
-- Argumentos escritos por mim: [
-  
+- Argumentos escritos por mim (as linhas `= frase A | frase B` do arquivo `exemplos/meus_argumentos.txt` foram acrescentadas depois pelo Claude, para o tradutor entender que conjugações diferentes são a mesma proposição; as frases são minhas):
+
 Se eu estudar, então não serei reprovado em álgebra.
 Se eu não jogar tênis de mesa, então estudarei.
 Mas fui reprovado em álgebra.
@@ -68,17 +68,15 @@ Se o programa falhar, a compilação está errada.
 O programa falhou.
 Logo, a compilação está errada.
 
-]
+- Testes que rodei no meu computador: Não consegui rodar, porque o meu terminal Linux não reconhecia o comando do Python (o projeto não tem outras dependências). Pedi ao Claude que rodasse os testes e os meus argumentos: 14 testes, todos OK, e os 3 argumentos saíram válidos (resultados em `docs/resultado_dos_testes.txt` e `docs/saida_argumentos_do_aluno.txt`).
 
-- Testes que rodei no meu computador: [meu linux não tinha as depêndencias py instaladas, logo, não consegui rodar e pedi pro claude rodar os meus testes.]
-
-- O que aprendi / o que ficou difícil: [Aprendi algumas implementações de phyton e sua estrutura que é diferente de c, e reaprendi a forma como o claude escreveu os teoremas, visto que no slide estava por ex: (P v 1) é uma tautologia. / a única dificuldade foi não conseguir rodar no meu terminal pois não tinha as dependências baixadas.]
+- O que aprendi / o que ficou difícil: Aprendi algumas implementações de Python e sua estrutura que é diferente de c, e reaprendi a forma como o claude escreveu os teoremas, visto que no slide estava por ex: (P v 1) é uma tautologia. / a única dificuldade foi não conseguir rodar no meu terminal, pois o comando do Python não era reconhecido.
 
 ## Resumo de contribuições
 
 | Parte | Claude | Aluno |
 |---|---|---|
-| Projeto, código, testes, README | tudo | revisão e execução |
+| Projeto, código, testes, README | tudo | revisão e conferência |
 | Tabela de leis e enunciados dos teoremas | primeira versão | conferência com o caderno |
 | Exemplos de argumentos | 7 exemplos em `exemplos/argumentos.txt` | 3 argumentos próprios |
-| Este documento | estrutura e registro da interação 1 | seção "Contribuição do aluno" |
+| Este documento | estrutura e registro das interações 1 e 2 | seção "Contribuição do aluno" |
