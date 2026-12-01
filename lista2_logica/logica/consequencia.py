@@ -1,7 +1,5 @@
 """Consequência lógica  P1, ..., Pn ⊨ Q  pelos dois teoremas.
 
-ATENÇÃO (confirmar com o caderno): os enunciados abaixo são os teoremas usuais.
-
   Teorema 1:  P1,...,Pn ⊨ Q   sse   (P1 ∧ ... ∧ Pn) → Q  é uma tautologia.
   Teorema 2:  P1,...,Pn ⊨ Q   sse   P1 ∧ ... ∧ Pn ∧ ¬Q  é insatisfatível (contradição).
 """
