@@ -21,7 +21,7 @@ Python à escolha do Claude. Informou que o professor exige o uso de LLMs.
 | DPLL em Python para 1(iv), com exportação DIMACS | mesma ideia do seminário de SAT; o solver em C do seminário serve de conferência |
 | Dedução natural por fecho em rodadas, só com as 6 regras | prova curta e sem regras fora da lista |
 | Tradutor por regras (sem IA em execução) | resultado previsível e explicável; limitações documentadas no README |
-| Os "2 teoremas" de 2(iii) assumidos como condicional-tautologia e premissas∧¬conclusão-insatisfatível | são os enunciados usuais; **o aluno deve conferir com o caderno** |
+| Os "2 teoremas" de 2(iii) assumidos como condicional-tautologia e premissas∧¬conclusão-insatisfatível | são os enunciados usuais; conferido pelo aluno com o caderno |
 | Testes automáticos contra força bruta (14 testes) | confirmar que FNC, FND, DPLL, equivalência e dedução estão corretos |
 
 **Resultado:** código em `logica/`, `main.py`, `tests/`, `exemplos/` e a documentação em `README.md` e `docs/`.
