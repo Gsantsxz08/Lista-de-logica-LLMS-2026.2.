@@ -53,7 +53,8 @@ os 3 argumentos saíram válidos. A saída está em `docs/saida_argumentos_do_al
 
 - Conferência dos 2 teoremas de consequência lógica: [os teoremas estão corretos, entretanto, não lembrava da forma de escrita utilizada e tive de reaprendê-las.]
 
-- Argumentos escritos por mim: [Se eu estudar, então não serei reprovado em álgebra.
+- Argumentos escritos por mim: [
+Se eu estudar, então não serei reprovado em álgebra.
 Se eu não jogar tênis de mesa, então estudarei.
 Mas fui reprovado em álgebra.
 Logo, joguei tênis de mesa.
