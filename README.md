@@ -1,0 +1,1 @@
+# Lista-de-logica-LLMS-2026.2.
