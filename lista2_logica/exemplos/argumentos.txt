@@ -1,0 +1,31 @@
+# Exemplos de argumentos (feitos pelo Claude). Separe argumentos com uma linha "---".
+# Cada frase é uma premissa; a conclusão começa com "Logo,", "Portanto," etc.
+Se chove, então a rua molha.
+Chove.
+Logo, a rua molha.
+---
+Se estudo, então passo.
+Não passo.
+Portanto, não estudo.
+---
+Se estudo, passo.
+Se passo, me formo.
+Logo, se estudo, me formo.
+---
+Ou vou ao cinema ou fico em casa.
+Não vou ao cinema.
+Logo, fico em casa.
+---
+Se chove e venta, a feira fecha.
+Chove.
+Venta.
+Logo, a feira fecha.
+---
+Se chove, a rua molha.
+A rua molha.
+Logo, chove.
+---
+Chove ou neva.
+Se chove, faz frio.
+Se neva, faz frio.
+Logo, faz frio.
