@@ -47,14 +47,11 @@ os 3 argumentos saíram válidos. A saída está em `docs/saida_argumentos_do_al
 
 ## Contribuição do aluno
 
-> Preencha esta seção com o que você de fato fez (veja `docs/PARTE_DO_ALUNO.md`). Exemplos do que registrar:
-> o que pediu ao Claude, o que conferiu ou corrigiu, que exemplos escreveu, o que aprendeu.
-
 - Pedido feito ao Claude: [Pedi ao claude que verificasse o documento e a permissão de seu uso, e pedi que fizesse 95% do trabalho (código, casos testes, etc) e deixasse as conferências e execuções para mim.]
 
-- Conferência da tabela de equivalências com o caderno (o que mudou): [de acordo com o slide da parte 1 do curso, fornecido no classroom da turma, nada mudou e está tudo correto, exceto que no slide fornecido não há a nomeação exata das equivalências, ainda assim, consegui identificar todas.]
+- Conferência da tabela de equivalências: [de acordo com o slide da parte 1 do curso, fornecido no classroom da turma, nada mudou e está tudo correto, exceto que no slide fornecido não há a nomeação exata das equivalências, ainda assim, consegui identificar todas.]
 
-- Conferência dos 2 teoremas de consequência lógica: [os teoremas estão corretos, entretanto, não lembrava dessa forma de escrita e tive de reaprendê-los.]
+- Conferência dos 2 teoremas de consequência lógica: [os teoremas estão corretos, entretanto, não lembrava da forma de escrita utilizada e tive de reaprendê-las.]
 
 - Argumentos escritos por mim: [Se eu estudar, então não serei reprovado em álgebra.
 Se eu não jogar tênis de mesa, então estudarei.
