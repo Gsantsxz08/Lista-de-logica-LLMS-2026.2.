@@ -1,7 +1,7 @@
 """Manipulação algébrica: cada passo aplica UMA lei de equivalência nomeada.
 
-As leis estão em LEIS (nome -> enunciado). Se a tabela vista em sala tiver
-nomes diferentes, basta ajustar os textos desse dicionário.
+As leis estão em LEIS (nome -> enunciado). Os nomes são os usuais: o slide da
+disciplina traz as equivalências sem nomeá-las, e o aluno conferiu que todas estão cobertas.
 
 Funções principais:
     derivar_fnc(f) / derivar_fnd(f) -> (resultado, passos)
