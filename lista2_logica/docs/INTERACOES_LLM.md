@@ -54,6 +54,7 @@ os 3 argumentos saíram válidos. A saída está em `docs/saida_argumentos_do_al
 - Conferência dos 2 teoremas de consequência lógica: [os teoremas estão corretos, entretanto, não lembrava da forma de escrita utilizada e tive de reaprendê-las.]
 
 - Argumentos escritos por mim: [
+  
 Se eu estudar, então não serei reprovado em álgebra.
 Se eu não jogar tênis de mesa, então estudarei.
 Mas fui reprovado em álgebra.
@@ -66,6 +67,7 @@ Logo, Fiquei forte.
 Se o programa falhar, a compilação está errada.
 O programa falhou.
 Logo, a compilação está errada.
+
 ]
 
 - Testes que rodei no meu computador: [meu linux não tinha as depêndencias py instaladas, logo, não consegui rodar e pedi pro claude rodar os meus testes.]
