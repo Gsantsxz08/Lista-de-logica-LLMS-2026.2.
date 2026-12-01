@@ -1,0 +1,187 @@
+
+======================================================================
+2(i) Tradução para a lógica proposicional
+======================================================================
+   P = eu estudar
+   Q = serei reprovado em álgebra
+   R = eu jogar tênis de mesa
+
+   P1: Se eu estudar, então não serei reprovado em álgebra.
+       P → ¬Q
+   P2: Se eu não jogar tênis de mesa, então estudarei.
+       ¬R → P
+   P3: Mas fui reprovado em álgebra.
+       Q
+   Conclusão: joguei tênis de mesa.
+       R
+
+   Argumento:  P → ¬Q, ¬R → P, Q  ⊢  R
+
+======================================================================
+2(ii) Dedução natural (MP, MT, SH, SD, ∧I, ∧E)
+======================================================================
+Não foi possível derivar a conclusão só com as 6 regras. Linhas obtidas:
+    1. P → ¬Q                             Premissa
+    2. ¬R → P                             Premissa
+    3. Q                                  Premissa
+    4. ¬R → ¬Q                            SH 2, 1
+
+Com a regra extra Dupla negação (¬¬A ≡ A), que NÃO está entre as 6 da lista, a prova sai:
+    1. P → ¬Q                             Premissa
+    2. ¬R → P                             Premissa
+    3. Q                                  Premissa
+    4. ¬¬Q                                Dupla negação (regra extra) 3
+    5. ¬P                                 MT 1, 4
+    6. ¬¬R                                MT 2, 5
+    7. R                                  Dupla negação (regra extra) 6
+
+A conclusão foi derivada usando a dupla negação.
+
+======================================================================
+2(iii) Consequência lógica
+======================================================================
+Teorema 1: o argumento é válido sse (P1 ∧ ... ∧ Pn) → Q é tautologia.
+   (P1 ∧ ... ∧ Pn) → Q  =  (P → ¬Q) ∧ (¬R → P) ∧ Q → R
+P | Q | R | P → ¬Q | ¬R → P | Q | R | (P → ¬Q) ∧ (¬R → P) ∧ Q → R
+--+---+---+--------+--------+---+---+----------------------------
+V | V | V |   F    |   V    | V | V |              V             
+V | V | F |   F    |   V    | V | F |              V             
+V | F | V |   V    |   V    | F | V |              V             
+V | F | F |   V    |   V    | F | F |              V             
+F | V | V |   V    |   V    | V | V |              V             
+F | V | F |   V    |   F    | V | F |              V             
+F | F | V |   V    |   V    | F | V |              V             
+F | F | F |   V    |   F    | F | F |              V             
+   Classificação do condicional: tautologia.
+   Logo o argumento é VÁLIDO.
+
+Teorema 2: o argumento é válido sse P1 ∧ ... ∧ Pn ∧ ¬Q é insatisfatível.
+   P1 ∧ ... ∧ Pn ∧ ¬Q  =  (P → ¬Q) ∧ (¬R → P) ∧ Q ∧ ¬R
+P | Q | R | P → ¬Q | ¬R → P | Q | ¬R | (P → ¬Q) ∧ (¬R → P) ∧ Q ∧ ¬R
+--+---+---+--------+--------+---+----+-----------------------------
+V | V | V |   F    |   V    | V | F  |              F              
+V | V | F |   F    |   V    | V | V  |              F              
+V | F | V |   V    |   V    | F | F  |              F              
+V | F | F |   V    |   V    | F | V  |              F              
+F | V | V |   V    |   V    | V | F  |              F              
+F | V | F |   V    |   F    | V | V  |              F              
+F | F | V |   V    |   V    | F | F  |              F              
+F | F | F |   V    |   F    | F | V  |              F              
+   Classificação da conjunção: contradição.
+   Conferência com o SAT solver (DPLL) sobre a FNC Q ∧ ¬R ∧ (P ∨ R) ∧ (¬P ∨ ¬Q): insatisfazível.
+   Logo o argumento é VÁLIDO.
+
+======================================================================
+Conclusão
+======================================================================
+Argumento VÁLIDO (confirmado pela dedução natural e pelos dois teoremas). A dedução precisou da regra extra de dupla negação.
+
+======================================================================
+2(i) Tradução para a lógica proposicional
+======================================================================
+   P = eu treino
+   Q = fico forte
+
+   P1: Se eu treino, fico forte.
+       P → Q
+   P2: Treinei.
+       P
+   Conclusão: Fiquei forte.
+       Q
+
+   Argumento:  P → Q, P  ⊢  Q
+
+======================================================================
+2(ii) Dedução natural (MP, MT, SH, SD, ∧I, ∧E)
+======================================================================
+    1. P → Q                              Premissa
+    2. P                                  Premissa
+    3. Q                                  MP 1, 2
+
+A conclusão foi derivada: argumento VÁLIDO por dedução natural.
+
+======================================================================
+2(iii) Consequência lógica
+======================================================================
+Teorema 1: o argumento é válido sse (P1 ∧ ... ∧ Pn) → Q é tautologia.
+   (P1 ∧ ... ∧ Pn) → Q  =  (P → Q) ∧ P → Q
+P | Q | P → Q | P | Q | (P → Q) ∧ P → Q
+--+---+-------+---+---+----------------
+V | V |   V   | V | V |        V       
+V | F |   F   | V | F |        V       
+F | V |   V   | F | V |        V       
+F | F |   V   | F | F |        V       
+   Classificação do condicional: tautologia.
+   Logo o argumento é VÁLIDO.
+
+Teorema 2: o argumento é válido sse P1 ∧ ... ∧ Pn ∧ ¬Q é insatisfatível.
+   P1 ∧ ... ∧ Pn ∧ ¬Q  =  (P → Q) ∧ P ∧ ¬Q
+P | Q | P → Q | P | ¬Q | (P → Q) ∧ P ∧ ¬Q
+--+---+-------+---+----+-----------------
+V | V |   V   | V | F  |        F        
+V | F |   F   | V | V  |        F        
+F | V |   V   | F | F  |        F        
+F | F |   V   | F | V  |        F        
+   Classificação da conjunção: contradição.
+   Conferência com o SAT solver (DPLL) sobre a FNC P ∧ ¬Q ∧ (¬P ∨ Q): insatisfazível.
+   Logo o argumento é VÁLIDO.
+
+======================================================================
+Conclusão
+======================================================================
+Argumento VÁLIDO (confirmado pela dedução natural e pelos dois teoremas).
+
+======================================================================
+2(i) Tradução para a lógica proposicional
+======================================================================
+   P = o programa falhar
+   Q = a compilação está errada
+
+   P1: Se o programa falhar, a compilação está errada.
+       P → Q
+   P2: O programa falhou.
+       P
+   Conclusão: a compilação está errada.
+       Q
+
+   Argumento:  P → Q, P  ⊢  Q
+
+======================================================================
+2(ii) Dedução natural (MP, MT, SH, SD, ∧I, ∧E)
+======================================================================
+    1. P → Q                              Premissa
+    2. P                                  Premissa
+    3. Q                                  MP 1, 2
+
+A conclusão foi derivada: argumento VÁLIDO por dedução natural.
+
+======================================================================
+2(iii) Consequência lógica
+======================================================================
+Teorema 1: o argumento é válido sse (P1 ∧ ... ∧ Pn) → Q é tautologia.
+   (P1 ∧ ... ∧ Pn) → Q  =  (P → Q) ∧ P → Q
+P | Q | P → Q | P | Q | (P → Q) ∧ P → Q
+--+---+-------+---+---+----------------
+V | V |   V   | V | V |        V       
+V | F |   F   | V | F |        V       
+F | V |   V   | F | V |        V       
+F | F |   V   | F | F |        V       
+   Classificação do condicional: tautologia.
+   Logo o argumento é VÁLIDO.
+
+Teorema 2: o argumento é válido sse P1 ∧ ... ∧ Pn ∧ ¬Q é insatisfatível.
+   P1 ∧ ... ∧ Pn ∧ ¬Q  =  (P → Q) ∧ P ∧ ¬Q
+P | Q | P → Q | P | ¬Q | (P → Q) ∧ P ∧ ¬Q
+--+---+-------+---+----+-----------------
+V | V |   V   | V | F  |        F        
+V | F |   F   | V | V  |        F        
+F | V |   V   | F | F  |        F        
+F | F |   V   | F | V  |        F        
+   Classificação da conjunção: contradição.
+   Conferência com o SAT solver (DPLL) sobre a FNC P ∧ ¬Q ∧ (¬P ∨ Q): insatisfazível.
+   Logo o argumento é VÁLIDO.
+
+======================================================================
+Conclusão
+======================================================================
+Argumento VÁLIDO (confirmado pela dedução natural e pelos dois teoremas).

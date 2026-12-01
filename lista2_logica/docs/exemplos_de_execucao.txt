@@ -1,0 +1,525 @@
+
+======================================================================
+1(i) Equivalência:  A = P → Q   B = ¬Q → ¬P
+======================================================================
+
+--- Método algébrico (leis de equivalência) ---
+1) Levando A à FNC:
+   P → Q
+   ≡ ¬P ∨ Q                                           [Implicação material]
+2) Levando B à FNC:
+   ¬Q → ¬P
+   ≡ ¬¬Q ∨ ¬P                                         [Implicação material]
+   ≡ Q ∨ ¬P                                           [Dupla negação]
+   ≡ ¬P ∨ Q                                           [Comutatividade]
+3) As duas FNC são idênticas. Logo  A ≡ FNC ≡ B.
+
+--- Método da tabela-verdade ---
+P | Q | P → Q | ¬Q → ¬P
+--+---+-------+--------
+V | V |   V   |    V   
+V | F |   F   |    F   
+F | V |   V   |    V   
+F | F |   V   |    V   
+Resultado: EQUIVALENTES (a tabela não tem linha em que A e B diferem).
+Os dois métodos concordam.
+
+======================================================================
+1(i) Equivalência:  A = P → Q   B = Q → P
+======================================================================
+
+--- Método algébrico (leis de equivalência) ---
+1) Levando A à FNC:
+   P → Q
+   ≡ ¬P ∨ Q                                           [Implicação material]
+2) Levando B à FNC:
+   Q → P
+   ≡ ¬Q ∨ P                                           [Implicação material]
+   ≡ P ∨ ¬Q                                           [Comutatividade]
+3) As FNC simplificadas diferem. Para decidir, expande-se cada cláusula a todas as variáveis (P, Q) pela lei da Expansão (complemento + distributividade + identidade):
+   FNC plena de A: (¬P ∨ Q)
+   FNC plena de B: (P ∨ ¬Q)
+4) As FNC plenas diferem: a cláusula (¬P ∨ Q) aparece só em A. Logo  A ≢ B.
+   Valoração que os separa: P=V, Q=F
+
+--- Método da tabela-verdade ---
+P | Q | P → Q | Q → P
+--+---+-------+------
+V | V |   V   |   V  
+V | F |   F   |   V  
+F | V |   V   |   F  
+F | F |   V   |   V  
+Resultado: NÃO equivalentes (a tabela tem 2 linha(s) em que diferem).
+Os dois métodos concordam.
+
+======================================================================
+1(i) Equivalência:  A = ¬(P ∧ Q)   B = ¬P ∨ ¬Q
+======================================================================
+
+--- Método algébrico (leis de equivalência) ---
+1) Levando A à FNC:
+   ¬(P ∧ Q)
+   ≡ ¬P ∨ ¬Q                                          [De Morgan]
+2) Levando B à FNC:
+   ¬P ∨ ¬Q
+3) As duas FNC são idênticas. Logo  A ≡ FNC ≡ B.
+
+--- Método da tabela-verdade ---
+P | Q | ¬(P ∧ Q) | ¬P ∨ ¬Q
+--+---+----------+--------
+V | V |    F     |    F   
+V | F |    V     |    V   
+F | V |    V     |    V   
+F | F |    V     |    V   
+Resultado: EQUIVALENTES (a tabela não tem linha em que A e B diferem).
+Os dois métodos concordam.
+
+======================================================================
+1(ii) FNC de  (P → Q) ∧ (Q → R) → (P → R)
+======================================================================
+   (P → Q) ∧ (Q → R) → (P → R)
+   ≡ ¬((P → Q) ∧ (Q → R)) ∨ (P → R)                   [Implicação material]
+   ≡ ¬((¬P ∨ Q) ∧ (Q → R)) ∨ (P → R)                  [Implicação material]
+   ≡ ¬((¬P ∨ Q) ∧ (¬Q ∨ R)) ∨ (P → R)                 [Implicação material]
+   ≡ ¬((¬P ∨ Q) ∧ (¬Q ∨ R)) ∨ (¬P ∨ R)                [Implicação material]
+   ≡ (¬(¬P ∨ Q) ∨ ¬(¬Q ∨ R)) ∨ (¬P ∨ R)               [De Morgan]
+   ≡ (¬¬P ∧ ¬Q ∨ ¬(¬Q ∨ R)) ∨ (¬P ∨ R)                [De Morgan]
+   ≡ (P ∧ ¬Q ∨ ¬(¬Q ∨ R)) ∨ (¬P ∨ R)                  [Dupla negação]
+   ≡ (P ∧ ¬Q ∨ ¬¬Q ∧ ¬R) ∨ (¬P ∨ R)                   [De Morgan]
+   ≡ (P ∧ ¬Q ∨ Q ∧ ¬R) ∨ (¬P ∨ R)                     [Dupla negação]
+   ≡ P ∧ ¬Q ∨ Q ∧ ¬R ∨ ¬P ∨ R                         [Associatividade]
+   ≡ (P ∨ Q ∧ ¬R ∨ ¬P ∨ R) ∧ (¬Q ∨ Q ∧ ¬R ∨ ¬P ∨ R)   [Distributividade]
+   ≡ ⊤ ∧ (¬Q ∨ Q ∧ ¬R ∨ ¬P ∨ R)                       [Complemento]
+   ≡ (¬Q ∨ Q ∧ ¬R ∨ ¬P ∨ R)                           [Identidade]
+   ≡ ¬Q ∨ Q ∧ ¬R ∨ ¬P ∨ R                             [Identidade]
+   ≡ (¬Q ∨ Q ∨ ¬P ∨ R) ∧ (¬Q ∨ ¬R ∨ ¬P ∨ R)           [Distributividade]
+   ≡ ⊤ ∧ (¬Q ∨ ¬R ∨ ¬P ∨ R)                           [Complemento]
+   ≡ (¬Q ∨ ¬R ∨ ¬P ∨ R)                               [Identidade]
+   ≡ ¬Q ∨ ¬R ∨ ¬P ∨ R                                 [Identidade]
+   ≡ ⊤                                                [Complemento]
+
+FNC = ⊤
+Conferência pela tabela-verdade: equivalente à original ✓
+A sentença original é uma tautologia.
+
+======================================================================
+1(ii) FNC de  P ↔ Q
+======================================================================
+   P ↔ Q
+   ≡ (P → Q) ∧ (Q → P)                                [Bicondicional]
+   ≡ (¬P ∨ Q) ∧ (Q → P)                               [Implicação material]
+   ≡ (¬P ∨ Q) ∧ (¬Q ∨ P)                              [Implicação material]
+   ≡ (P ∨ ¬Q) ∧ (¬P ∨ Q)                              [Comutatividade]
+
+FNC = (P ∨ ¬Q) ∧ (¬P ∨ Q)
+Conferência pela tabela-verdade: equivalente à original ✓
+A sentença original é uma contingência.
+
+======================================================================
+1(iii) FND de  P ↔ Q
+======================================================================
+   P ↔ Q
+   ≡ (P → Q) ∧ (Q → P)                                [Bicondicional]
+   ≡ (¬P ∨ Q) ∧ (Q → P)                               [Implicação material]
+   ≡ (¬P ∨ Q) ∧ (¬Q ∨ P)                              [Implicação material]
+   ≡ ¬P ∧ (¬Q ∨ P) ∨ Q ∧ (¬Q ∨ P)                     [Distributividade]
+   ≡ (¬P ∧ ¬Q ∨ ¬P ∧ P) ∨ Q ∧ (¬Q ∨ P)                [Distributividade]
+   ≡ ¬P ∧ ¬Q ∨ ¬P ∧ P ∨ Q ∧ (¬Q ∨ P)                  [Associatividade]
+   ≡ ¬P ∧ ¬Q ∨ ⊥ ∨ Q ∧ (¬Q ∨ P)                       [Complemento]
+   ≡ ¬P ∧ ¬Q ∨ Q ∧ (¬Q ∨ P)                           [Identidade]
+   ≡ ¬P ∧ ¬Q ∨ (Q ∧ ¬Q ∨ Q ∧ P)                       [Distributividade]
+   ≡ ¬P ∧ ¬Q ∨ Q ∧ ¬Q ∨ Q ∧ P                         [Associatividade]
+   ≡ ¬P ∧ ¬Q ∨ ⊥ ∨ Q ∧ P                              [Complemento]
+   ≡ ¬P ∧ ¬Q ∨ Q ∧ P                                  [Identidade]
+   ≡ P ∧ Q ∨ ¬P ∧ ¬Q                                  [Comutatividade]
+
+FND = P ∧ Q ∨ ¬P ∧ ¬Q
+Conferência pela tabela-verdade: equivalente à original ✓
+A sentença original é uma contingência.
+
+======================================================================
+1(iv) Satisfatibilidade de  (P ∨ Q) ∧ (¬P ∨ R) ∧ (¬Q ∨ R)
+======================================================================
+FNC usada (de 1(ii)): (P ∨ Q) ∧ (¬P ∨ R) ∧ (¬Q ∨ R)
+
+Passos do DPLL:
+  literal puro: R
+  literal puro: P
+  todas as cláusulas satisfeitas
+
+SATISFAZÍVEL. Modelo: P=V, R=V (variáveis não citadas podem ter qualquer valor).
+
+======================================================================
+1(iv) Satisfatibilidade de  (P → Q) ∧ P ∧ ¬Q
+======================================================================
+FNC usada (de 1(ii)): P ∧ ¬Q ∧ (¬P ∨ Q)
+
+Passos do DPLL:
+  propagação unitária: ¬Q  (cláusula {¬Q})
+  propagação unitária: ¬P  (cláusula {¬P})
+  conflito: cláusula vazia, volta (backtracking)
+
+INSATISFAZÍVEL (contradição): todos os ramos terminaram em conflito.
+
+======================================================================
+2(i) Tradução para a lógica proposicional
+======================================================================
+   P = estudo
+   Q = passo
+
+   P1: Se estudo, então passo.
+       P → Q
+   P2: Não passo.
+       ¬Q
+   Conclusão: não estudo.
+       ¬P
+
+   Argumento:  P → Q, ¬Q  ⊢  ¬P
+
+======================================================================
+2(ii) Dedução natural (MP, MT, SH, SD, ∧I, ∧E)
+======================================================================
+    1. P → Q                              Premissa
+    2. ¬Q                                 Premissa
+    3. ¬P                                 MT 1, 2
+
+A conclusão foi derivada: argumento VÁLIDO por dedução natural.
+
+======================================================================
+2(iii) Consequência lógica
+======================================================================
+Teorema 1: o argumento é válido sse (P1 ∧ ... ∧ Pn) → Q é tautologia.
+   (P1 ∧ ... ∧ Pn) → Q  =  (P → Q) ∧ ¬Q → ¬P
+P | Q | P → Q | ¬Q | ¬P | (P → Q) ∧ ¬Q → ¬P
+--+---+-------+----+----+------------------
+V | V |   V   | F  | F  |         V        
+V | F |   F   | V  | F  |         V        
+F | V |   V   | F  | V  |         V        
+F | F |   V   | V  | V  |         V        
+   Classificação do condicional: tautologia.
+   Logo o argumento é VÁLIDO.
+
+Teorema 2: o argumento é válido sse P1 ∧ ... ∧ Pn ∧ ¬Q é insatisfatível.
+   P1 ∧ ... ∧ Pn ∧ ¬Q  =  (P → Q) ∧ ¬Q ∧ ¬¬P
+P | Q | P → Q | ¬Q | ¬¬P | (P → Q) ∧ ¬Q ∧ ¬¬P
+--+---+-------+----+-----+-------------------
+V | V |   V   | F  |  V  |         F         
+V | F |   F   | V  |  V  |         F         
+F | V |   V   | F  |  F  |         F         
+F | F |   V   | V  |  F  |         F         
+   Classificação da conjunção: contradição.
+   Conferência com o SAT solver (DPLL) sobre a FNC P ∧ ¬Q ∧ (¬P ∨ Q): insatisfazível.
+   Logo o argumento é VÁLIDO.
+
+======================================================================
+Conclusão
+======================================================================
+Argumento VÁLIDO (confirmado pela dedução natural e pelos dois teoremas).
+
+======================================================================
+2(i) Tradução para a lógica proposicional
+======================================================================
+   P = estudo
+   Q = passo
+   R = me formo
+
+   P1: Se estudo, passo.
+       P → Q
+   P2: Se passo, me formo.
+       Q → R
+   Conclusão: se estudo, me formo.
+       P → R
+
+   Argumento:  P → Q, Q → R  ⊢  P → R
+
+======================================================================
+2(ii) Dedução natural (MP, MT, SH, SD, ∧I, ∧E)
+======================================================================
+    1. P → Q                              Premissa
+    2. Q → R                              Premissa
+    3. P → R                              SH 1, 2
+
+A conclusão foi derivada: argumento VÁLIDO por dedução natural.
+
+======================================================================
+2(iii) Consequência lógica
+======================================================================
+Teorema 1: o argumento é válido sse (P1 ∧ ... ∧ Pn) → Q é tautologia.
+   (P1 ∧ ... ∧ Pn) → Q  =  (P → Q) ∧ (Q → R) → (P → R)
+P | Q | R | P → Q | Q → R | P → R | (P → Q) ∧ (Q → R) → (P → R)
+--+---+---+-------+-------+-------+----------------------------
+V | V | V |   V   |   V   |   V   |              V             
+V | V | F |   V   |   F   |   F   |              V             
+V | F | V |   F   |   V   |   V   |              V             
+V | F | F |   F   |   V   |   F   |              V             
+F | V | V |   V   |   V   |   V   |              V             
+F | V | F |   V   |   F   |   V   |              V             
+F | F | V |   V   |   V   |   V   |              V             
+F | F | F |   V   |   V   |   V   |              V             
+   Classificação do condicional: tautologia.
+   Logo o argumento é VÁLIDO.
+
+Teorema 2: o argumento é válido sse P1 ∧ ... ∧ Pn ∧ ¬Q é insatisfatível.
+   P1 ∧ ... ∧ Pn ∧ ¬Q  =  (P → Q) ∧ (Q → R) ∧ ¬(P → R)
+P | Q | R | P → Q | Q → R | ¬(P → R) | (P → Q) ∧ (Q → R) ∧ ¬(P → R)
+--+---+---+-------+-------+----------+-----------------------------
+V | V | V |   V   |   V   |    F     |              F              
+V | V | F |   V   |   F   |    V     |              F              
+V | F | V |   F   |   V   |    F     |              F              
+V | F | F |   F   |   V   |    V     |              F              
+F | V | V |   V   |   V   |    F     |              F              
+F | V | F |   V   |   F   |    F     |              F              
+F | F | V |   V   |   V   |    F     |              F              
+F | F | F |   V   |   V   |    F     |              F              
+   Classificação da conjunção: contradição.
+   Conferência com o SAT solver (DPLL) sobre a FNC P ∧ ¬R ∧ (¬P ∨ Q) ∧ (¬Q ∨ R): insatisfazível.
+   Logo o argumento é VÁLIDO.
+
+======================================================================
+Conclusão
+======================================================================
+Argumento VÁLIDO (confirmado pela dedução natural e pelos dois teoremas).
+
+======================================================================
+2(i) Tradução para a lógica proposicional
+======================================================================
+   P = vou ao cinema
+   Q = fico em casa
+
+   P1: Ou vou ao cinema ou fico em casa.
+       (P ∨ Q) ∧ ¬(P ∧ Q)
+   P2: Não vou ao cinema.
+       ¬P
+   Conclusão: fico em casa.
+       Q
+
+   Argumento:  (P ∨ Q) ∧ ¬(P ∧ Q), ¬P  ⊢  Q
+
+======================================================================
+2(ii) Dedução natural (MP, MT, SH, SD, ∧I, ∧E)
+======================================================================
+    1. (P ∨ Q) ∧ ¬(P ∧ Q)                 Premissa
+    2. ¬P                                 Premissa
+    3. P ∨ Q                              Eliminação do ∧ 1
+    4. Q                                  SD 3, 2
+
+A conclusão foi derivada: argumento VÁLIDO por dedução natural.
+
+======================================================================
+2(iii) Consequência lógica
+======================================================================
+Teorema 1: o argumento é válido sse (P1 ∧ ... ∧ Pn) → Q é tautologia.
+   (P1 ∧ ... ∧ Pn) → Q  =  ((P ∨ Q) ∧ ¬(P ∧ Q)) ∧ ¬P → Q
+P | Q | (P ∨ Q) ∧ ¬(P ∧ Q) | ¬P | Q | ((P ∨ Q) ∧ ¬(P ∧ Q)) ∧ ¬P → Q
+--+---+--------------------+----+---+------------------------------
+V | V |         F          | F  | V |               V              
+V | F |         V          | F  | F |               V              
+F | V |         V          | V  | V |               V              
+F | F |         F          | V  | F |               V              
+   Classificação do condicional: tautologia.
+   Logo o argumento é VÁLIDO.
+
+Teorema 2: o argumento é válido sse P1 ∧ ... ∧ Pn ∧ ¬Q é insatisfatível.
+   P1 ∧ ... ∧ Pn ∧ ¬Q  =  ((P ∨ Q) ∧ ¬(P ∧ Q)) ∧ ¬P ∧ ¬Q
+P | Q | (P ∨ Q) ∧ ¬(P ∧ Q) | ¬P | ¬Q | ((P ∨ Q) ∧ ¬(P ∧ Q)) ∧ ¬P ∧ ¬Q
+--+---+--------------------+----+----+-------------------------------
+V | V |         F          | F  | F  |               F               
+V | F |         V          | F  | V  |               F               
+F | V |         V          | V  | F  |               F               
+F | F |         F          | V  | V  |               F               
+   Classificação da conjunção: contradição.
+   Conferência com o SAT solver (DPLL) sobre a FNC ¬P ∧ ¬Q ∧ (P ∨ Q): insatisfazível.
+   Logo o argumento é VÁLIDO.
+
+======================================================================
+Conclusão
+======================================================================
+Argumento VÁLIDO (confirmado pela dedução natural e pelos dois teoremas).
+
+======================================================================
+2(i) Tradução para a lógica proposicional
+======================================================================
+   P = chove
+   Q = venta
+   R = a feira fecha
+
+   P1: Se chove e venta, a feira fecha.
+       P ∧ Q → R
+   P2: Chove.
+       P
+   P3: Venta.
+       Q
+   Conclusão: a feira fecha.
+       R
+
+   Argumento:  P ∧ Q → R, P, Q  ⊢  R
+
+======================================================================
+2(ii) Dedução natural (MP, MT, SH, SD, ∧I, ∧E)
+======================================================================
+    1. P ∧ Q → R                          Premissa
+    2. P                                  Premissa
+    3. Q                                  Premissa
+    4. P ∧ Q                              Introdução do ∧ 2, 3
+    5. R                                  MP 1, 4
+
+A conclusão foi derivada: argumento VÁLIDO por dedução natural.
+
+======================================================================
+2(iii) Consequência lógica
+======================================================================
+Teorema 1: o argumento é válido sse (P1 ∧ ... ∧ Pn) → Q é tautologia.
+   (P1 ∧ ... ∧ Pn) → Q  =  (P ∧ Q → R) ∧ P ∧ Q → R
+P | Q | R | P ∧ Q → R | P | Q | R | (P ∧ Q → R) ∧ P ∧ Q → R
+--+---+---+-----------+---+---+---+------------------------
+V | V | V |     V     | V | V | V |            V           
+V | V | F |     F     | V | V | F |            V           
+V | F | V |     V     | V | F | V |            V           
+V | F | F |     V     | V | F | F |            V           
+F | V | V |     V     | F | V | V |            V           
+F | V | F |     V     | F | V | F |            V           
+F | F | V |     V     | F | F | V |            V           
+F | F | F |     V     | F | F | F |            V           
+   Classificação do condicional: tautologia.
+   Logo o argumento é VÁLIDO.
+
+Teorema 2: o argumento é válido sse P1 ∧ ... ∧ Pn ∧ ¬Q é insatisfatível.
+   P1 ∧ ... ∧ Pn ∧ ¬Q  =  (P ∧ Q → R) ∧ P ∧ Q ∧ ¬R
+P | Q | R | P ∧ Q → R | P | Q | ¬R | (P ∧ Q → R) ∧ P ∧ Q ∧ ¬R
+--+---+---+-----------+---+---+----+-------------------------
+V | V | V |     V     | V | V | F  |            F            
+V | V | F |     F     | V | V | V  |            F            
+V | F | V |     V     | V | F | F  |            F            
+V | F | F |     V     | V | F | V  |            F            
+F | V | V |     V     | F | V | F  |            F            
+F | V | F |     V     | F | V | V  |            F            
+F | F | V |     V     | F | F | F  |            F            
+F | F | F |     V     | F | F | V  |            F            
+   Classificação da conjunção: contradição.
+   Conferência com o SAT solver (DPLL) sobre a FNC P ∧ Q ∧ ¬R ∧ (¬P ∨ ¬Q ∨ R): insatisfazível.
+   Logo o argumento é VÁLIDO.
+
+======================================================================
+Conclusão
+======================================================================
+Argumento VÁLIDO (confirmado pela dedução natural e pelos dois teoremas).
+
+======================================================================
+2(i) Tradução para a lógica proposicional
+======================================================================
+   P = chove
+   Q = a rua molha
+
+   P1: Se chove, a rua molha.
+       P → Q
+   P2: A rua molha.
+       Q
+   Conclusão: chove.
+       P
+
+   Argumento:  P → Q, Q  ⊢  P
+
+======================================================================
+2(ii) Dedução natural (MP, MT, SH, SD, ∧I, ∧E)
+======================================================================
+Não foi possível derivar a conclusão só com as 6 regras. Linhas obtidas:
+    1. P → Q                              Premissa
+    2. Q                                  Premissa
+
+======================================================================
+2(iii) Consequência lógica
+======================================================================
+Teorema 1: o argumento é válido sse (P1 ∧ ... ∧ Pn) → Q é tautologia.
+   (P1 ∧ ... ∧ Pn) → Q  =  (P → Q) ∧ Q → P
+P | Q | P → Q | Q | P | (P → Q) ∧ Q → P
+--+---+-------+---+---+----------------
+V | V |   V   | V | V |        V       
+V | F |   F   | F | V |        V       
+F | V |   V   | V | F |        F       
+F | F |   V   | F | F |        V       
+   Classificação do condicional: contingência.
+   Logo o argumento é INVÁLIDO (o condicional tem linha F).
+
+Teorema 2: o argumento é válido sse P1 ∧ ... ∧ Pn ∧ ¬Q é insatisfatível.
+   P1 ∧ ... ∧ Pn ∧ ¬Q  =  (P → Q) ∧ Q ∧ ¬P
+P | Q | P → Q | Q | ¬P | (P → Q) ∧ Q ∧ ¬P
+--+---+-------+---+----+-----------------
+V | V |   V   | V | F  |        F        
+V | F |   F   | F | F  |        F        
+F | V |   V   | V | V  |        V        
+F | F |   V   | F | V  |        F        
+   Classificação da conjunção: contingência.
+   Conferência com o SAT solver (DPLL) sobre a FNC ¬P ∧ Q: satisfazível.
+   Contraexemplo (premissas V e conclusão F): P=F, Q=V (variáveis ausentes: qualquer valor).
+   Logo o argumento é INVÁLIDO.
+
+======================================================================
+Conclusão
+======================================================================
+Argumento INVÁLIDO (os dois teoremas mostram um contraexemplo; por isso não há prova).
+
+======================================================================
+2(i) Tradução para a lógica proposicional
+======================================================================
+   P = Chove
+   Q = neva
+   R = faz frio
+
+   P1: Chove ou neva.
+       P ∨ Q
+   P2: Se chove, faz frio.
+       P → R
+   P3: Se neva, faz frio.
+       Q → R
+   Conclusão: faz frio.
+       R
+
+   Argumento:  P ∨ Q, P → R, Q → R  ⊢  R
+
+======================================================================
+2(ii) Dedução natural (MP, MT, SH, SD, ∧I, ∧E)
+======================================================================
+Não foi possível derivar a conclusão só com as 6 regras. Linhas obtidas:
+    1. P ∨ Q                              Premissa
+    2. P → R                              Premissa
+    3. Q → R                              Premissa
+
+======================================================================
+2(iii) Consequência lógica
+======================================================================
+Teorema 1: o argumento é válido sse (P1 ∧ ... ∧ Pn) → Q é tautologia.
+   (P1 ∧ ... ∧ Pn) → Q  =  (P ∨ Q) ∧ (P → R) ∧ (Q → R) → R
+P | Q | R | P ∨ Q | P → R | Q → R | R | (P ∨ Q) ∧ (P → R) ∧ (Q → R) → R
+--+---+---+-------+-------+-------+---+--------------------------------
+V | V | V |   V   |   V   |   V   | V |                V               
+V | V | F |   V   |   F   |   F   | F |                V               
+V | F | V |   V   |   V   |   V   | V |                V               
+V | F | F |   V   |   F   |   V   | F |                V               
+F | V | V |   V   |   V   |   V   | V |                V               
+F | V | F |   V   |   V   |   F   | F |                V               
+F | F | V |   F   |   V   |   V   | V |                V               
+F | F | F |   F   |   V   |   V   | F |                V               
+   Classificação do condicional: tautologia.
+   Logo o argumento é VÁLIDO.
+
+Teorema 2: o argumento é válido sse P1 ∧ ... ∧ Pn ∧ ¬Q é insatisfatível.
+   P1 ∧ ... ∧ Pn ∧ ¬Q  =  (P ∨ Q) ∧ (P → R) ∧ (Q → R) ∧ ¬R
+P | Q | R | P ∨ Q | P → R | Q → R | ¬R | (P ∨ Q) ∧ (P → R) ∧ (Q → R) ∧ ¬R
+--+---+---+-------+-------+-------+----+---------------------------------
+V | V | V |   V   |   V   |   V   | F  |                F                
+V | V | F |   V   |   F   |   F   | V  |                F                
+V | F | V |   V   |   V   |   V   | F  |                F                
+V | F | F |   V   |   F   |   V   | V  |                F                
+F | V | V |   V   |   V   |   V   | F  |                F                
+F | V | F |   V   |   V   |   F   | V  |                F                
+F | F | V |   F   |   V   |   V   | F  |                F                
+F | F | F |   F   |   V   |   V   | V  |                F                
+   Classificação da conjunção: contradição.
+   Conferência com o SAT solver (DPLL) sobre a FNC ¬R ∧ (P ∨ Q) ∧ (¬P ∨ R) ∧ (¬Q ∨ R): insatisfazível.
+   Logo o argumento é VÁLIDO.
+
+======================================================================
+Conclusão
+======================================================================
+Argumento VÁLIDO (pelos dois teoremas), mas as 6 regras não bastam para prová-lo:
+o sistema de dedução da lista é incompleto (ex.: falta a prova por casos).

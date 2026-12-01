@@ -1,0 +1,19 @@
+test_equivalencia_algebrica_igual_a_tabela (test_logica.TestAlgebra.test_equivalencia_algebrica_igual_a_tabela) ... ok
+test_fnc_fnd_equivalentes_e_no_formato (test_logica.TestAlgebra.test_fnc_fnd_equivalentes_e_no_formato) ... ok
+test_leis_classicas (test_logica.TestAlgebra.test_leis_classicas) ... ok
+test_dedução_correta_e_teoremas_concordam (test_logica.TestArgumentos.test_dedução_correta_e_teoremas_concordam) ... ok
+test_incompletude_conhecida (test_logica.TestArgumentos.test_incompletude_conhecida) ... ok
+test_negacao_reusa_proposicao (test_logica.TestArgumentos.test_negacao_reusa_proposicao) ... ok
+test_regras (test_logica.TestArgumentos.test_regras) ... ok
+test_traducao (test_logica.TestArgumentos.test_traducao) ... ok
+test_erros (test_logica.TestParser.test_erros) ... ok
+test_ida_e_volta (test_logica.TestParser.test_ida_e_volta) ... ok
+test_precedencia (test_logica.TestParser.test_precedencia) ... ok
+test_simbolos_equivalentes (test_logica.TestParser.test_simbolos_equivalentes) ... ok
+test_dpll_contra_forca_bruta (test_logica.TestSat.test_dpll_contra_forca_bruta) ... ok
+test_vazio (test_logica.TestSat.test_vazio) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 2.039s
+
+OK
