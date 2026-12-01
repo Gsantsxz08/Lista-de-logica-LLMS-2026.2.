@@ -1,4 +1,4 @@
-# Argumentos do aluno. Linhas com "=" dizem que frases com conjugação diferente são a mesma proposição.
+Linhas com "=" dizem que frases com conjugação diferente são a mesma proposição.
 = eu estudar | estudarei
 = serei reprovado em álgebra | fui reprovado em álgebra
 = eu jogar tênis de mesa | joguei tênis de mesa
